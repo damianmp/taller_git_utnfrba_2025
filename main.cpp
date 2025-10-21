@@ -6,6 +6,8 @@ using namespace std;
 void suma(int num1, int num2, int& res);
 
 int main(int args, char** arg){
+	
+	cout << " = Curso git = "<< endl; 
 
 	int num1 = atoi(arg[1]);
 	int num2 = atoi(arg[2]);
