@@ -5,13 +5,13 @@ using namespace std;
 
 void suma(int num1, int num2, int& res);
 
-int main(char* args, char** arg){
+int main(int args, char** arg){
 
 	int num1 = atoi(arg[1]);
 	int num2 = atoi(arg[2]);
 	int res  = 0;
 
-	if( sizeof(args) > 0 )
+	if( args == 3 )
 	{
 		suma(num1, num2, res);
 	}
