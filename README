@@ -1,0 +1,4 @@
+Para copilar el archivo de ejemplo uso el siguiente comando:
+
+gcc main.cpp -lstdc++ -o main.o
+
